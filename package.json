@@ -1,0 +1,39 @@
+{
+  "name": "red-dwarf",
+  "author": {
+    "name": "Abel Franco",
+    "email": "abelfc0107@gmail.com"
+  },
+  "publisher": "afranco01",
+  "displayName": "Red Dwarf",
+  "description": "A dark theme with red accent and cool syntax palette",
+  "version": "1.0.0",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "galleryBanner": {
+    "color": "#0a0a0a",
+    "theme": "dark"
+  },
+  "keywords": ["dark", "red", "dwarf", "minimalist", "modern", "syntax"],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Red Dwarf",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Red Dwarf-color-theme.json"
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/afranco01/vscode-red-dwarf-theme"
+  },
+  "bugs": {
+    "url": "https://github.com/afranco01/vscode-red-dwarf-theme/issues"
+  }
+}
