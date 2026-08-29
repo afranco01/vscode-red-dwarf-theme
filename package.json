@@ -7,7 +7,7 @@
   "publisher": "afranco01",
   "displayName": "Red Dwarf",
   "description": "A dark theme with red accent and cool syntax palette",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "license": "MIT",
   "engines": {
     "vscode": "^1.70.0"

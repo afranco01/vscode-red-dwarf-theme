@@ -1,8 +1,9 @@
 # Change Log
 
-All notable changes to the "red-dwarf" extension will be documented in this file.
+## [1.1.0] - 2026-08-29
 
-Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how to structure this file.
+- Notebook: Added support for data visualization features.
+- Widget colors updated.
 
 ## [1.0.0] - 2026-04-10
 

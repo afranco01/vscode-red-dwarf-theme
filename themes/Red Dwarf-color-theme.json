@@ -1,7 +1,6 @@
 {
 	"name": "Red Dwarf",
 	"colors": {
-		// activity bar
 		"activityBar.activeBackground": "#0a0a0a",
 		"activityBar.activeFocusBorder": "#000",
 		"activityBar.background": "#0a0a0a",
@@ -10,7 +9,7 @@
 		"activityBarBadge.background": "#000",
 		"activityBarBadge.foreground": "#E0234E",
 		"activityBar.border": "#00000000",
-		// base
+
 		"focusBorder": "#00000000",
 		"foreground": "#7fa0b1",
 		"disabledForeground": "default",
@@ -19,10 +18,10 @@
 		"selection.background": "#424d53",
 		"icon.foreground": "#E0234E",
 		"sash.hoverBorder": "#E0234E",
-		// button
+
 		"button.background": "#E0234E",
 		"button.foreground": "#7fa0b1",
-		// editor
+
 		"editor.background": "#0a0a0a",
 		"editor.foreground": "#ebebeb",
     "editor.selectionBackground": "#424d53",
@@ -33,17 +32,24 @@
 		"editorRuler.foreground": "#2f2f2f",
 		"editorGroupHeader.tabsBackground": "#0a0a0a",
 		"editorSuggestWidget.background": "#0a0a0a",
+    "editorSuggestWidget.border": "#7fa0b133",
 		"editorSuggestWidget.highlightForeground": "#E0234E",
 		"editorSuggestWidget.focusHighlightForeground": "#E0234E",
 		"editorSuggestWidget.foreground": "#7fa0b1",
 		"editorWhitespace.foreground": "#2f2f2f",
-		// git
+    "editorWidget.background": "#0f0f0f",
+
 		"gitDecoration.untrackedResourceForeground": "#37c2b6",
     "gitDecoration.ignoredResourceForeground": "#424d53",
 		"gitDecoration.modifiedResourceForeground": "#d6af78",
-    // input
+
     "input.background": "#0a0a0a",
-		// list
+
+    "keybindingLabel.background": "#0f0f0f",
+    "keybindingLabel.border": "#00000000",
+    "keybindingLabel.bottomBorder": "#2f2f2f66",
+    "keybindingLabel.foreground": "#7fa0b1",
+
 		"list.activeSelectionBackground": "#000",
 		"list.activeSelectionForeground": "#E0234E",
 		"list.highlightForeground": "#E0234E",
@@ -52,30 +58,40 @@
 		"list.inactiveSelectionBackground": "#000",
 		"list.hoverBackground": "#000",
 		"list.inactiveSelectionForeground": "#E0234E",
-		// menu
+
 		"menu.background": "#0a0a0a",
 		"menu.foreground": "#7fa0b1",
-		// notifications
+
+    "notebook.editorBackground": "#0a0a0a",
+    "notebook.cellEditorBackground": "#0f0f0f",
+    "notebook.cellBorderColor": "#00000000",
+    "notebook.focusedCellBorder": "#E0234E",
+    "notebook.focusedEditorBorder": "#00000000",
+    "notebook.cellInsertionIndicator": "#E0234E",
+    "notebook.cellStatusBarItemHoverBackground": "#2f2f2f",
+    "notebook.cellToolbarSeparator": "#00000000",
+
 		"notifications.background": "#000",
 		"notifications.foreground": "#7fa0b1",
-		// panel
+
 		"panel.background": "#0a0a0a",
 		"panel.border": "#000",
 		"panelTitle.activeForeground": "#E0234E",
 		"panelTitle.inactiveForeground": "#7fa0b1",
-		// picker group
+		"panelTitleBadge.background": "#ff7171",
+
 		"pickerGroup.border": "#7fa0b1",
-		// quick input
+
 		"quickInput.background": "#0a0a0a",
 		"quickInput.foreground": "#7fa0b1",
-		// status bar
+
 		"statusBar.background": "#0a0a0a",
 		"statusBar.border": "#00000000",
 		"statusBar.foreground": "#424d53",
 		"statusBar.debuggingBackground": "#ff7171",
 		"statusBar.debuggingForeground": "#0a0a0a",
 		"statusBar.noFolderBackground": "#161515",
-		// side bar
+
 		"sideBar.background": "#0a0a0a",
 		"sideBar.border": "#00000000",
 		"sideBar.foreground": "#7fa0b1",
@@ -87,7 +103,11 @@
 		"sideBarSectionHeader.border": "#00000000",
 		"sideBarSectionHeader.foreground": "#7fa0b1",
     "sideBarStickyScroll.border": "#00000000",
-		// tabs
+
+    "scrollbarSlider.activeBackground": "#E0234E",
+    "scrollbarSlider.background": "#2f2f2f66",
+    "scrollbarSlider.hoverBackground": "#2f2f2f",
+
 		"tab.activeBackground": "#0a0a0a",
 		"tab.activeBorderTop": "#E0234E",
 		"tab.activeForeground": "#7fa0b1",
@@ -98,7 +118,7 @@
     "tab.lastPinnedBorder": "#00000000",
     "tab.unfocusedActiveBorderTop": "#00000000",
 		"tab.unfocusedInactiveBackground": "#0a0a0a",
-		// terminal
+
 		"terminal.ansiBlack": "#2d2d2d",
 		"terminal.ansiRed": "#cc6666",
 		"terminal.ansiGreen": "#99cc99",
@@ -115,16 +135,17 @@
 		"terminal.ansiBrightMagenta": "#d670d6",
 		"terminal.ansiBrightCyan": "#4cd1d1",
 		"terminal.ansiBrightWhite": "#ffffff",
-		// title bar
+
 		"titleBar.activeBackground": "#0a0a0a",
 		"titleBar.activeForeground": "#424d53", 
 		"titleBar.inactiveBackground": "#0a0a0a",
 		"titleBar.inactiveForeground": "default",
 		"titleBar.border": "#00000000",
-		"panelTitleBadge.background": "#ff7171",
-		// window
+
+    "toolbar.hoverBackground": "#000",
+
 		"window.activeBorder": "#0a0a0a",
-		"window.inactiveBorder": "default",
+		"window.inactiveBorder": "#0a0a0a",
 	},
 	"tokenColors": [
     {
